@@ -1,5 +1,5 @@
 * [Home][home]
-* [Testing Basics][testing-basiscs]
+* [Testing Basics][testing-basics]
 * [Testable Code][testable-code]
 * [Testing Concurrency][testing-concurrency]
 * [Embedding][embedding]
